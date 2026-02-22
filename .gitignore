@@ -1,0 +1,24 @@
+# 忽略 Keil 编译产生的临时文件
+Objects/
+Listings/
+*.obj
+*.lst
+*.crf
+*.d
+*.o
+*.pyc
+*.bak
+*.dep
+*.lnp
+*.sct
+*.htm
+*.build_log.htm
+*.map
+
+# 忽略用户特定的配置文件（这些文件包含你的窗口布局，换台电脑可能报错）
+*.uvgui.*
+*.uvoptx
+
+# 忽略备份文件
+JLinkLog.txt
+*.orig
